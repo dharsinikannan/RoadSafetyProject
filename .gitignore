@@ -1,0 +1,28 @@
+# API Keys and secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+env/
+
+# Spark checkpoints (large, auto-generated)
+checkpoints/
+checkpoints_realtime/
+checkpoints_backup_20260512_090920/
+
+# Output files
+output/
+output_backup_20260512_090920/
+
+# Jupyter/IDE
+.ipynb_checkpoints/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
